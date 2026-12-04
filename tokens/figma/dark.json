@@ -57,7 +57,7 @@
       },
       "secondary": {
         "$type": "color",
-        "$value": "{slate.400}",
+        "$value": "{slate.200}",
         "$description": "Supporting text under a title."
       },
       "muted": {

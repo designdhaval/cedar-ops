@@ -13,7 +13,7 @@
   --color-border-strong: var(--slate-700); /** Borders that must stand out: focused inputs, selected rows. */
   --color-border-brand: var(--ink-700); /** Dividers inside brand areas. */
   --color-text-primary: var(--slate-50); /** Main body text and headings. */
-  --color-text-secondary: var(--slate-400); /** Supporting text under a title. */
+  --color-text-secondary: var(--slate-200); /** Supporting text under a title. */
   --color-text-muted: var(--slate-400); /** Timestamps, helper text and captions only. Never for key data. */
   --color-text-on-primary: var(--slate-950); /** Text on Primary buttons and other action-primary fills. */
   --color-text-link: var(--indigo-300); /** Inline text links. */
