@@ -1,0 +1,30 @@
+# Runs the validate-ui checks on every pull request. Red means it doesn't merge.
+name: validate-ui
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-ui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      # Tokens: tokens.css must match what Figma exported
+      - run: npm run tokens && git diff --exit-code src/styles
+
+      # DESIGN.md must still pass lint
+      - run: npx @google/design.md lint DESIGN.md
+
+      # Build Storybook fresh, so the accessibility check sees today's code
+      - run: npm run build-storybook -- --output-dir storybook-static
+      - run: npx http-server storybook-static -p 6006 -s &
+
+      # The four checks
+      - run: node .claude/skills/validate-ui/scripts/validate-ui.mjs --a11y http://localhost:6006
