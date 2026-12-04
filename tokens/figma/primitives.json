@@ -1,0 +1,190 @@
+{
+  "slate": {
+    "0": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "25": {
+      "$type": "color",
+      "$value": "#f7f8fa"
+    },
+    "50": {
+      "$type": "color",
+      "$value": "#f1f3f6"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#e6e9ef"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#d3d8e1"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#8a93a6"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#667085"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#4b5468"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#333b4d"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#1f2534"
+    },
+    "850": {
+      "$type": "color",
+      "$value": "#171c29"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#11151f"
+    },
+    "950": {
+      "$type": "color",
+      "$value": "#0a0d14"
+    }
+  },
+  "green": {
+    "100": {
+      "$type": "color",
+      "$value": "#dcf7ea"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#34d399"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#047857"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#0b3b2c"
+    }
+  },
+  "amber": {
+    "100": {
+      "$type": "color",
+      "$value": "#fef3c7"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#fbbf24"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#b45309"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#422a06"
+    }
+  },
+  "red": {
+    "100": {
+      "$type": "color",
+      "$value": "#fee2e2"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#f87171"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#dc2626"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#b91c1c"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#4a1416"
+    }
+  },
+  "ink": {
+    "300": {
+      "$type": "color",
+      "$value": "#b4b9e3"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#8c93c9"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#232c7a"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#161d5c"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#0d1240"
+    }
+  },
+  "indigo": {
+    "50": {
+      "$type": "color",
+      "$value": "#eef0ff"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#a9b1ff"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#7f8bff"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#5867ff"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#3d4cf2"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#2e3ac7"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#1c2366"
+    }
+  },
+  "cyan": {
+    "100": {
+      "$type": "color",
+      "$value": "#d9f8fb"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#22d3e6"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#06b6cc"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#0b3a44"
+    }
+  },
+  "magenta": {
+    "400": {
+      "$type": "color",
+      "$value": "#f472d0"
+    }
+  }
+}

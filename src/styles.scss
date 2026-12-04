@@ -1,0 +1,11 @@
+@use 'styles/tokens';
+@use 'styles/tokens-dark';
+@use 'styles/fonts';
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}

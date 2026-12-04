@@ -1,0 +1,76 @@
+{
+  "space": {
+    "1": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "4px. Icon to label gaps."
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "8px. Tight gaps inside badges and chips."
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "12px. Gaps inside compact rows."
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "16px. Default padding and gap."
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "20px. Card header padding."
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "24px. Card padding and gaps between cards."
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "32px. Section gaps."
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$description": "40px. Large section gaps."
+    },
+    "12": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "48px. Page margins."
+    }
+  },
+  "radius": {
+    "sm": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Badges, chips, small controls."
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Buttons and inputs."
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Cards and panels."
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "999px",
+      "$description": "Avatars and pills."
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Hero band and modals."
+    }
+  }
+}

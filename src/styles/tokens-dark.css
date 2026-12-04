@@ -1,0 +1,38 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme='dark'] {
+  --color-bg-canvas: var(--slate-950); /** Page background behind all cards. Never on components. */
+  --color-bg-surface: var(--slate-900); /** Card, panel and table backgrounds. The default surface. */
+  --color-bg-raised: var(--slate-850); /** Menus, popovers and modals that sit above a surface. */
+  --color-bg-subtle: var(--slate-800); /** Quiet fills: table header rows, input backgrounds, hover rows. */
+  --color-bg-brand: var(--ink-900); /** Hero band and the sidebar only. */
+  --color-bg-brand-raised: var(--ink-800); /** Cards placed on top of the brand background. */
+  --color-border-default: var(--slate-800); /** Card, table and input borders. */
+  --color-border-strong: var(--slate-700); /** Borders that must stand out: focused inputs, selected rows. */
+  --color-border-brand: var(--ink-700); /** Dividers inside brand areas. */
+  --color-text-primary: var(--slate-50); /** Main body text and headings. */
+  --color-text-secondary: var(--slate-400); /** Supporting text under a title. */
+  --color-text-muted: var(--slate-400); /** Timestamps, helper text and captions only. Never for key data. */
+  --color-text-on-primary: var(--slate-950); /** Text on Primary buttons and other action-primary fills. */
+  --color-text-link: var(--indigo-300); /** Inline text links. */
+  --color-text-on-brand: var(--slate-0); /** Main text on brand backgrounds. */
+  --color-text-on-brand-muted: var(--ink-400); /** Secondary text on brand backgrounds. */
+  --color-action-primary: var(--indigo-400); /** Primary buttons and the main action. One per view. */
+  --color-action-primary-hover: var(--indigo-300); /** Hover state of Primary buttons only. */
+  --color-action-primary-subtle: var(--indigo-900); /** Selected chips, active nav items, light brand highlights. */
+  --color-status-success-fg: var(--green-400); /** On time, done, passed. Text and icon on success-bg. */
+  --color-status-success-bg: var(--green-900); /** Badge background for success states. */
+  --color-status-warning-fg: var(--amber-400); /** Delayed, gate change, at risk. Text and icon on warning-bg. */
+  --color-status-warning-bg: var(--amber-900); /** Badge background for warning states. */
+  --color-status-danger-fg: var(--red-400); /** Cancelled, errors, overdue and destructive actions only. Never for decoration. */
+  --color-status-danger-bg: var(--red-900); /** Badge background for danger states. */
+  --color-status-info-bg: var(--cyan-900); /** Badge background for boarding and info states. */
+  --color-chart-primary: var(--indigo-400); /** First data series in charts. */
+  --color-chart-secondary: var(--cyan-400); /** Second data series in charts. */
+  --color-chart-neutral: var(--slate-700); /** Gridlines, baselines and empty chart areas. */
+  --color-focus-ring: var(--indigo-400); /** Keyboard focus outline on every interactive element. */
+  --color-accent-cyan: var(--cyan-400); /** Data highlights in charts and progress bars. Not for status. */
+  --color-accent-magenta: var(--magenta-400); /** Count pills and attention markers. Not for status. */
+}

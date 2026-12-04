@@ -1,0 +1,95 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --slate-0: #ffffff;
+  --slate-25: #f7f8fa;
+  --slate-50: #f1f3f6;
+  --slate-100: #e6e9ef;
+  --slate-200: #d3d8e1;
+  --slate-400: #8a93a6;
+  --slate-500: #667085;
+  --slate-600: #4b5468;
+  --slate-700: #333b4d;
+  --slate-800: #1f2534;
+  --slate-850: #171c29;
+  --slate-900: #11151f;
+  --slate-950: #0a0d14;
+  --green-100: #dcf7ea;
+  --green-400: #34d399;
+  --green-600: #047857;
+  --green-900: #0b3b2c;
+  --amber-100: #fef3c7;
+  --amber-400: #fbbf24;
+  --amber-700: #b45309;
+  --amber-900: #422a06;
+  --red-100: #fee2e2;
+  --red-400: #f87171;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+  --red-900: #4a1416;
+  --ink-300: #b4b9e3;
+  --ink-400: #8c93c9;
+  --ink-700: #232c7a;
+  --ink-800: #161d5c;
+  --ink-900: #0d1240;
+  --indigo-50: #eef0ff;
+  --indigo-300: #a9b1ff;
+  --indigo-400: #7f8bff;
+  --indigo-500: #5867ff;
+  --indigo-600: #3d4cf2;
+  --indigo-700: #2e3ac7;
+  --indigo-900: #1c2366;
+  --cyan-100: #d9f8fb;
+  --cyan-400: #22d3e6;
+  --cyan-500: #06b6cc;
+  --cyan-900: #0b3a44;
+  --magenta-400: #f472d0;
+  --space-1: 4px; /** 4px. Icon to label gaps. */
+  --space-2: 8px; /** 8px. Tight gaps inside badges and chips. */
+  --space-3: 12px; /** 12px. Gaps inside compact rows. */
+  --space-4: 16px; /** 16px. Default padding and gap. */
+  --space-5: 20px; /** 20px. Card header padding. */
+  --space-6: 24px; /** 24px. Card padding and gaps between cards. */
+  --space-8: 32px; /** 32px. Section gaps. */
+  --space-10: 40px; /** 40px. Large section gaps. */
+  --space-12: 48px; /** 48px. Page margins. */
+  --radius-sm: 4px; /** Badges, chips, small controls. */
+  --radius-md: 8px; /** Buttons and inputs. */
+  --radius-lg: 16px; /** Cards and panels. */
+  --radius-full: 999px; /** Avatars and pills. */
+  --radius-xl: 24px; /** Hero band and modals. */
+  --color-bg-canvas: var(--slate-50); /** Page background behind all cards. Never on components. */
+  --color-bg-surface: var(--slate-0); /** Card, panel and table backgrounds. The default surface. */
+  --color-bg-raised: var(--slate-0); /** Menus, popovers and modals that sit above a surface. */
+  --color-bg-subtle: var(--slate-25); /** Quiet fills: table header rows, input backgrounds, hover rows. */
+  --color-bg-brand: var(--ink-900); /** Hero band and the sidebar only. */
+  --color-bg-brand-raised: var(--ink-800); /** Cards placed on top of the brand background. */
+  --color-border-default: var(--slate-100); /** Card, table and input borders. */
+  --color-border-strong: var(--slate-200); /** Borders that must stand out: focused inputs, selected rows. */
+  --color-border-brand: var(--ink-700); /** Dividers inside brand areas. */
+  --color-text-primary: var(--slate-900); /** Main body text and headings. */
+  --color-text-secondary: var(--slate-600); /** Supporting text under a title. */
+  --color-text-muted: var(--slate-600); /** Timestamps, helper text and captions only. Never for key data. */
+  --color-text-on-primary: var(--slate-0); /** Text on Primary buttons and other action-primary fills. */
+  --color-text-link: var(--indigo-600); /** Inline text links. */
+  --color-text-on-brand: var(--slate-0); /** Main text on brand backgrounds. */
+  --color-text-on-brand-muted: var(--ink-300); /** Secondary text on brand backgrounds. */
+  --color-action-primary: var(--indigo-600); /** Primary buttons and the main action. One per view. */
+  --color-action-primary-hover: var(--indigo-700); /** Hover state of Primary buttons only. */
+  --color-action-primary-subtle: var(--indigo-50); /** Selected chips, active nav items, light brand highlights. */
+  --color-status-success-fg: var(--green-600); /** On time, done, passed. Text and icon on success-bg. */
+  --color-status-success-bg: var(--green-100); /** Badge background for success states. */
+  --color-status-warning-fg: var(--amber-700); /** Delayed, gate change, at risk. Text and icon on warning-bg. */
+  --color-status-warning-bg: var(--amber-100); /** Badge background for warning states. */
+  --color-status-danger-fg: var(--red-700); /** Cancelled, errors, overdue and destructive actions only. Never for decoration. */
+  --color-status-danger-bg: var(--red-100); /** Badge background for danger states. */
+  --color-status-info-bg: var(--cyan-100); /** Badge background for boarding and info states. */
+  --color-chart-primary: var(--indigo-500); /** First data series in charts. */
+  --color-chart-secondary: var(--cyan-500); /** Second data series in charts. */
+  --color-chart-neutral: var(--slate-200); /** Gridlines, baselines and empty chart areas. */
+  --color-focus-ring: var(--indigo-500); /** Keyboard focus outline on every interactive element. */
+  --color-accent-cyan: var(--cyan-400); /** Data highlights in charts and progress bars. Not for status. */
+  --color-accent-magenta: var(--magenta-400); /** Count pills and attention markers. Not for status. */
+}

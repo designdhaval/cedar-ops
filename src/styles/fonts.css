@@ -1,0 +1,5 @@
+/* Hand-written. Not generated. Fonts are not Figma variables yet. */
+:root {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+}

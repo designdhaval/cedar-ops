@@ -1,0 +1,180 @@
+{
+  "color": {
+    "bg": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{slate.50}",
+        "$description": "Page background behind all cards. Never on components."
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{slate.0}",
+        "$description": "Card, panel and table backgrounds. The default surface."
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{slate.0}",
+        "$description": "Menus, popovers and modals that sit above a surface."
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{slate.25}",
+        "$description": "Quiet fills: table header rows, input backgrounds, hover rows."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{ink.900}",
+        "$description": "Hero band and the sidebar only."
+      },
+      "brand-raised": {
+        "$type": "color",
+        "$value": "{ink.800}",
+        "$description": "Cards placed on top of the brand background."
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{slate.100}",
+        "$description": "Card, table and input borders."
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{slate.200}",
+        "$description": "Borders that must stand out: focused inputs, selected rows."
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{ink.700}",
+        "$description": "Dividers inside brand areas."
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{slate.900}",
+        "$description": "Main body text and headings."
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{slate.600}",
+        "$description": "Supporting text under a title."
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{slate.600}",
+        "$description": "Timestamps, helper text and captions only. Never for key data."
+      },
+      "on-primary": {
+        "$type": "color",
+        "$value": "{slate.0}",
+        "$description": "Text on Primary buttons and other action-primary fills."
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{indigo.600}",
+        "$description": "Inline text links."
+      },
+      "on-brand": {
+        "$type": "color",
+        "$value": "{slate.0}",
+        "$description": "Main text on brand backgrounds."
+      },
+      "on-brand-muted": {
+        "$type": "color",
+        "$value": "{ink.300}",
+        "$description": "Secondary text on brand backgrounds."
+      }
+    },
+    "action": {
+      "primary": {
+        "$type": "color",
+        "$value": "{indigo.600}",
+        "$description": "Primary buttons and the main action. One per view."
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{indigo.700}",
+        "$description": "Hover state of Primary buttons only."
+      },
+      "primary-subtle": {
+        "$type": "color",
+        "$value": "{indigo.50}",
+        "$description": "Selected chips, active nav items, light brand highlights."
+      }
+    },
+    "status": {
+      "success-fg": {
+        "$type": "color",
+        "$value": "{green.600}",
+        "$description": "On time, done, passed. Text and icon on success-bg."
+      },
+      "success-bg": {
+        "$type": "color",
+        "$value": "{green.100}",
+        "$description": "Badge background for success states."
+      },
+      "warning-fg": {
+        "$type": "color",
+        "$value": "{amber.700}",
+        "$description": "Delayed, gate change, at risk. Text and icon on warning-bg."
+      },
+      "warning-bg": {
+        "$type": "color",
+        "$value": "{amber.100}",
+        "$description": "Badge background for warning states."
+      },
+      "danger-fg": {
+        "$type": "color",
+        "$value": "{red.700}",
+        "$description": "Cancelled, errors, overdue and destructive actions only. Never for decoration."
+      },
+      "danger-bg": {
+        "$type": "color",
+        "$value": "{red.100}",
+        "$description": "Badge background for danger states."
+      },
+      "info-bg": {
+        "$type": "color",
+        "$value": "{cyan.100}",
+        "$description": "Badge background for boarding and info states."
+      }
+    },
+    "chart": {
+      "primary": {
+        "$type": "color",
+        "$value": "{indigo.500}",
+        "$description": "First data series in charts."
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{cyan.500}",
+        "$description": "Second data series in charts."
+      },
+      "neutral": {
+        "$type": "color",
+        "$value": "{slate.200}",
+        "$description": "Gridlines, baselines and empty chart areas."
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "{indigo.500}",
+        "$description": "Keyboard focus outline on every interactive element."
+      }
+    },
+    "accent": {
+      "cyan": {
+        "$type": "color",
+        "$value": "{cyan.400}",
+        "$description": "Data highlights in charts and progress bars. Not for status."
+      },
+      "magenta": {
+        "$type": "color",
+        "$value": "{magenta.400}",
+        "$description": "Count pills and attention markers. Not for status."
+      }
+    }
+  }
+}
