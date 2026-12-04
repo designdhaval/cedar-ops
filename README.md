@@ -1,59 +1,38 @@
-# CedarOps
+# CedarOps · AeroDesk
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+The code behind **AI-Ready Design Systems**, an 8-part YouTube series by [DesignLift](https://www.youtube.com/channel/UCvY2nnXFAQktj93mKpDt-Uw) for designers who build with Claude.
 
-## Development server
+Cedar Coast is a **fictional airline** made for teaching. AeroDesk is its design system, and CedarOps is the duty-manager app built from it. Airport codes are used only as sample data. Nothing here is affiliated with any real airline.
 
-To start a local development server, run:
+## What's inside
+| Folder / file | What it is | Episode |
+|---|---|---|
+| `tokens/figma/*.json` | Figma variables exported as DTCG tokens (primitives, light, dark, dimensions) | 2, 3 |
+| `sd.config.mjs` → `src/styles/tokens*.css` | Style Dictionary build: `npm run tokens` | 3 |
+| `projects/aero-ui` | Angular component library (button, card, table, badge, avatar, empty state, input, stat card) | 4 |
+| `.storybook` | Storybook with light/dark themes, accessibility checks and the Storybook MCP | 4, 7 |
+| `CLAUDE.md` | Rules Claude follows in this repo (Figma MCP first, Angular + tokens, build before "done") | 5, 6 |
+| `DESIGN.md` | The design system written for AI (tokens + rules), linted with `@google/design.md` | 6, 8 |
+| `.claude/skills/build-screen` | Skill: plan, stop and ask about gaps, build, check | 6, 7 |
+| `src/app/report-delay` + `briefs/` | The delay-report flow prototyped from a brief | 7 |
+| `.claude/skills/validate-ui` + `.github/workflows/validate-ui.yml` | 4 checks: raw colours, spacing scale, library imports, accessibility on every story | 8 |
 
+## Episodes
+1. Claude Built a Dashboard Using Only My Design System — https://youtu.be/8u4mhiCpky4
+2. Design Tokens AI Can Actually Read — https://youtu.be/wF-nruCFHf0
+3. Figma Variables to CSS Tokens with One Command — https://youtu.be/6RTAFp3yv18
+4. An Angular Component Library + Storybook — https://youtu.be/lJ7qHywW5h0
+5. MCP for Designers: Connect Figma to Claude Code — https://youtu.be/Ig0_bNgdjfM
+6. Teach Claude Your Design System (DESIGN.md + a Skill) — https://youtu.be/XuGK6nKVljM
+7. Prototyping a Full Flow with Claude — https://youtu.be/G1HTlnXINJ0
+8. Keeping Figma and Code in Sync — https://youtu.be/JJLywV5nnPw
+
+## Run it
+Needs Node 24.
 ```bash
-ng serve
+npm install
+npm run tokens       # Figma tokens → CSS
+npm start            # app at http://localhost:4200
+npm run storybook    # component library
+node .claude/skills/validate-ui/scripts/validate-ui.mjs   # the 4 checks (build Storybook first)
 ```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
