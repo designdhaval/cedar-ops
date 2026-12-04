@@ -17,7 +17,7 @@ colors:
   border: "#e6e9ef"
   border-strong: "#d3d8e1"
   text: "#11151f"
-  text-secondary: "#4b5468"
+  text-secondary: "#333b4d"
   text-muted: "#4b5468"
   success: "#047857"
   success-bg: "#dcf7ea"
@@ -109,19 +109,19 @@ components:
   badge-warning:
     backgroundColor: "{colors.warning-bg}"
     textColor: "{colors.warning}"
-    rounded: "{rounded.sm}"
+    rounded: "{rounded.full}"
   badge-success:
     backgroundColor: "{colors.success-bg}"
     textColor: "{colors.success}"
-    rounded: "{rounded.sm}"
+    rounded: "{rounded.full}"
   badge-danger:
     backgroundColor: "{colors.danger-bg}"
     textColor: "{colors.danger}"
-    rounded: "{rounded.sm}"
+    rounded: "{rounded.full}"
   badge-brand:
     backgroundColor: "{colors.primary-subtle}"
     textColor: "{colors.primary}"
-    rounded: "{rounded.sm}"
+    rounded: "{rounded.full}"
   page:
     backgroundColor: "{colors.canvas}"
     textColor: "{colors.text}"
@@ -184,7 +184,7 @@ Flat. Depth comes from the canvas and surface colours and a 1px border (`--color
 
 ## Shapes
 
-`radius-md` (8px) for buttons and inputs, `radius-lg` (16px) for cards and panels, `radius-sm` (4px) for badges, `radius-full` for avatars and pills.
+`radius-md` (8px) for buttons and inputs, `radius-lg` (16px) for cards and panels, `radius-sm` (4px) for small tags, `radius-full` for badges, avatars and pills.
 
 ## Components
 

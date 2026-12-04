@@ -11,7 +11,7 @@ export type Tone = 'brand' | 'success' | 'warning' | 'danger' | 'accent' | 'neut
   styles: `
     .badge {
       display: inline-flex; align-items: center; gap: var(--space-1);
-      padding: 2px var(--space-2); border-radius: var(--radius-full);
+      padding: var(--space-1) var(--space-2); border-radius: var(--radius-full);
       font: 600 12px/16px var(--font-sans); white-space: nowrap;
     }
     i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
