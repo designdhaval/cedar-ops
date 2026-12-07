@@ -13,7 +13,7 @@ Each episode goes live at 9:30 PM IST. Its link is added here on that day.
 
 | # | Episode | Goes live |
 |---|---|---|
-| 1 | Claude Built a Dashboard Using Only My Design System | Mon 7 Dec 2026 |
+| 1 | [I Gave Claude My Design System. It Built This Dashboard](https://youtu.be/dX9Kevzsjog) | Mon 7 Dec 2026 |
 | 2 | Design Tokens AI Can Actually Read (Figma Variables) | Wed 9 Dec 2026 |
 | 3 | Figma Variables to CSS Tokens with One Command | Fri 11 Dec 2026 |
 | 4 | I Turned My Design System Into an Angular Library (+ Storybook) | Mon 14 Dec 2026 |
