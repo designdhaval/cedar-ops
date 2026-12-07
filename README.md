@@ -9,18 +9,18 @@ The project files from **AI-Ready Design Systems**, a free 8-part YouTube series
 ---
 
 ## The episodes
-Each episode goes live at 9:30 PM IST. Its link is added here on that day.
+Each episode goes live at 9:30 PM IST. Before then, its link opens a Premiere page where you can tap "Notify me".
 
 | # | Episode | Goes live |
 |---|---|---|
 | 1 | [I Gave Claude My Design System. It Built This Dashboard](https://youtu.be/dX9Kevzsjog) | Mon 7 Dec 2026 |
-| 2 | Design Tokens AI Can Actually Read (Figma Variables) | Wed 9 Dec 2026 |
-| 3 | Figma Variables to CSS Tokens with One Command | Fri 11 Dec 2026 |
-| 4 | I Turned My Design System Into an Angular Library (+ Storybook) | Mon 14 Dec 2026 |
-| 5 | MCP for Designers: Connect Figma to Claude Code | Wed 16 Dec 2026 |
-| 6 | Teach Claude Your Design System (DESIGN.md + a Skill) | Fri 18 Dec 2026 |
-| 7 | I Prototyped a Full Flow with Claude (and Tried to Break It) | Mon 21 Dec 2026 |
-| 8 | How to Stop AI-Built UI from Drifting Off Your Design System | Wed 23 Dec 2026 |
+| 2 | [Design Tokens AI Can Actually Read (Figma Variables)](https://youtu.be/RU1aILatmkk) | Wed 9 Dec 2026 |
+| 3 | [Figma Variables to CSS Tokens with One Command](https://youtu.be/lK0ELRHty2g) | Fri 11 Dec 2026 |
+| 4 | [I Turned My Design System Into an Angular Library (+ Storybook)](https://youtu.be/sl3caYVtH14) | Mon 14 Dec 2026 |
+| 5 | [MCP for Designers: Connect Figma to Claude Code](https://youtu.be/C2Yo0SwtSec) | Wed 16 Dec 2026 |
+| 6 | [Teach Claude Your Design System (DESIGN.md + a Skill)](https://youtu.be/89GSgCXXnx0) | Fri 18 Dec 2026 |
+| 7 | [I Prototyped a Full Flow with Claude (and Tried to Break It)](https://youtu.be/cmZxEjadkX4) | Mon 21 Dec 2026 |
+| 8 | [How to Catch AI Code That Breaks Your Design System](https://youtu.be/UJfjx9Y5R2Y) | Wed 23 Dec 2026 |
 
 ---
 
