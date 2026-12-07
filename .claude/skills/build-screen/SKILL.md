@@ -11,4 +11,4 @@ description: Use when asked to build a new screen, form or flow for AeroDesk.
 4. Build in Angular. Import components from `'aero-ui'` only. Use tokens for every colour, space and radius.
 5. Anything built outside the library is marked DRAFT.
 6. Build with `npx ng build` and fix every error.
-7. Run `node tools/validate-ui.mjs` and report the result.
+7. Run the checks with the validate-ui skill (`.claude/skills/validate-ui/SKILL.md`): build Storybook first, then run its script. Report the result.

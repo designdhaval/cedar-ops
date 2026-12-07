@@ -8,6 +8,11 @@ description: Check UI code against the AeroDesk design system before it merges. 
 The script counts. You explain.
 
 ## 1. Run the checks
+The first time on a machine, install the browser the accessibility check uses:
+```
+npx playwright install chromium
+```
+Then:
 ```
 npm run build-storybook -- --output-dir storybook-static
 npx http-server storybook-static -p 6006 -s &

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/angular-vite';
 import { applicationConfig } from '@storybook/angular-vite';
-import { provideRouter } from '@angular/router';
+import { provideRouter, withDisabledInitialNavigation } from '@angular/router';
 import { DelayFlow } from './flow.service';
 import { flights } from './flow-data';
 import { PickFlight } from './pick-flight';
@@ -11,7 +11,7 @@ import { Review } from './review';
 const state = (s: { flight?: string; reason?: string; time?: string }) =>
   applicationConfig({
     providers: [
-      provideRouter([]),
+      provideRouter([], withDisabledInitialNavigation()),
       { provide: DelayFlow, useFactory: () => {
         const f = new DelayFlow();
         if (s.flight) f.flight.set(flights.find((x) => x.flight === s.flight) ?? null);

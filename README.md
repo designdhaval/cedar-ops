@@ -35,7 +35,7 @@ Each episode goes live at 9:30 PM IST. Its link is added here on that day.
 
 ## Step 1. Install Node.js (one time)
 1. Go to [nodejs.org](https://nodejs.org).
-2. Download the version marked **LTS** (24 or newer).
+2. Download the version marked **LTS** (24 or newer). Node 22 also works, but `npm install` may then change `package-lock.json`. That's harmless; you can ignore it.
 3. Open the file you downloaded and click through the installer, like any other app.
 
 ## Step 2. Download the project
@@ -62,6 +62,11 @@ npm install
 ```
 It downloads what the project needs. It takes 1 to 3 minutes and prints a lot of text. That's normal. Wait until you can type again.
 
+Then paste this line too. It installs the browser that the accessibility check uses (about 1 minute):
+```bash
+npx playwright install chromium
+```
+
 ## Step 5. See the app
 ```bash
 npm start
@@ -81,12 +86,13 @@ When it's ready, open **http://localhost:6006** in your browser. Click any compo
 ## Step 7. Build a screen with Claude
 This is the fun part: you describe a screen, and Claude builds it using only this design system.
 
-1. Install Claude Code by following the steps on [claude.com/claude-code](https://claude.com/claude-code), and sign in with your Claude account.
-2. Open the Terminal inside the **cedar-ops-main** folder (Step 3), type `claude` and press Enter.
-3. Ask in plain words, for example:
+1. Claude works best here after episode 5, which connects Figma and the Angular CLI to Claude. Without them it still works: it uses the components in this project instead.
+2. Install Claude Code by following the steps on [claude.com/claude-code](https://claude.com/claude-code), and sign in with your Claude account.
+3. Open the Terminal inside the **cedar-ops-main** folder (Step 3), type `claude` and press Enter.
+4. Ask in plain words, for example:
    > Use the build-screen skill to build a crew roster screen.
-4. Claude reads the design system rules first, shows you a plan, and **waits for your OK**. If the library is missing something, it asks you before making it up.
-5. Say "go ahead". When it's done, run `npm start` (Step 5) to see your new screen.
+5. Claude reads the design system rules first, shows you a plan, and **waits for your OK**. If the library is missing something, it asks you before making it up.
+6. Say "go ahead". When it's done, run `npm start` (Step 5) to see your new screen.
 
 Want to check Claude's work? Ask Claude:
 > Run the validate-ui checks.
@@ -120,6 +126,7 @@ Get the Figma side too: the free **AeroDesk Figma file** on Figma Community: htt
 | `npm start` says the port is already in use | The app is already running in another Terminal window. Use that one, or press `Ctrl + C` there first. |
 | A lot of yellow **warnings** during `npm install` | That's normal. Only red **errors** matter. |
 | The page doesn't load | Make sure the Terminal is still running. Don't close it while you're using the app. |
+| `Executable doesn't exist… run npx playwright install` | Run `npx playwright install chromium` (Step 4), then try again. |
 | Anything else | Ask Claude Code: "I got this error, what should I do?" and paste the error. |
 
 ---
